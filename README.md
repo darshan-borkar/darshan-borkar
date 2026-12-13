@@ -104,9 +104,7 @@ I'm an M.Sc. Zoology graduate who believes in continuous improvement, exploring 
 
 ---
 
-### 🔗 Links
-- [**Portfolio**](#) *(Add your portfolio link here)*
-- [**Contact**](mailto:your.email@example.com) *(Update with your email)*
+### 🌐 Let's Connect
 
 <a href="https://www.linkedin.com/in/your-linkedin-profile" target="blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -115,5 +113,8 @@ I'm an M.Sc. Zoology graduate who believes in continuous improvement, exploring 
   <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<!-- Optional: fun GIF. Consider replacing with a bioinformatics or data-themed GIF! -->
-![image](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXh2ZzdlYWZndHl2dWcyb2RveHlpYzhsand5YmRmaHRwdXhlcGZhZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/l3q2wJsC23ikJg9xe/giphy.gif)
+<a href="mailto:dborkar57@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
+
