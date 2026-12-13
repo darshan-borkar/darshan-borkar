@@ -23,28 +23,29 @@ I'm an M.Sc. Zoology graduate who believes in continuous improvement, exploring 
 
 ### 🛠️ SKILL STACK
 
-**Languages & Infrastructure**  
+**Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+
+**Workflow & Containerization**  
 ![Nextflow](https://img.shields.io/badge/Nextflow-1abc9c?style=flat-square&logo=nextflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Conda](https://img.shields.io/badge/Conda-43B02A?style=flat-square&logo=anaconda&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+
 
 **Bioinformatics & Genomics**  
 ![GATK](https://img.shields.io/badge/GATK-150458?style=flat-square&logoColor=white)
-![Seurat](https://img.shields.io/badge/Seurat-217346?style=flat-square&logoColor=white)
-![Scanpy](https://img.shields.io/badge/Scanpy-217346?style=flat-square&logoColor=white)
 ![DESeq2](https://img.shields.io/badge/DESeq2-150458?style=flat-square&logoColor=white)
 ![WES/WGS](https://img.shields.io/badge/WES%2FWGS-0d1117?style=flat-square&logoColor=white)
 ![scRNA-seq](https://img.shields.io/badge/scRNA--seq-0d1117?style=flat-square&logoColor=white)
 
-**Data Science & Analytics**  
+
+**Cloud & Databases**  
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ---
