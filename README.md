@@ -101,7 +101,7 @@ I'm an M.Sc. Zoology graduate who believes in continuous improvement, exploring 
 
 ### 📊 Stats
 <!-- Stats card by anuraghazra/github-readme-stats -->
-![Darshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=darshan-bokar&show_icons=true&theme=gruvbox)
+![Darshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=darshan-borkar&show_icons=true&theme=gruvbox)
 
 ---
 
