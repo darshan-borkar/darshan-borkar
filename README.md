@@ -51,7 +51,6 @@ I'm an M.Sc. Zoology graduate who believes in continuous improvement, exploring 
 ---
 
 ### Projects - Showcase
-*(Note: These are tailored placeholder projects. Replace the links and descriptions with your actual repositories!)*
 
 <table>
   <tr>
