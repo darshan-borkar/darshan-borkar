@@ -50,54 +50,6 @@ I'm an M.Sc. Zoology graduate who believes in continuous improvement, exploring 
 
 ---
 
-### Projects - Showcase
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/darshan-bokar/Projects/blob/main/Bioinformatics/Genomic-Pipeline.md">
-        <img src="https://learn.nextwork.org/projects/static/aws-devops-vscode/architecture-complete.png"
-             alt="Genomic Data Pipeline"
-             style="width:100%; height:200px; object-fit:cover; border-radius: 8px;"/>
-      </a>
-      <br/>
-      <b>Genomic Data Processing Pipeline</b><br/>
-      <sub>Automated and scalable Nextflow pipeline for processing raw sequencing data on AWS.</sub><br/>
-      🔗 <a href="https://github.com/darshan-bokar/Projects">Repo</a>
-      <br/>
-      <sub>Tags: Nextflow, Docker, AWS, Bioinformatics</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/darshan-bokar/Projects/blob/main/DataEngineering/Bio-Data-Warehouse.md">
-        <img src="https://camo.githubusercontent.com/6b6af843159b1de02c9a7ae1908b05a29b1c2383077f1c3d38a08ac7889c81bd/687474703a2f2f6c6561726e2e6e7874776f726b2e6f72672f68617070795f6d61726f6f6e5f6a6f6c6c795f7265645f63757272616e742f75706c6f6164732f6177732d6e6574776f726b732d7670635f3266616366393237"
-             alt="Bioinformatics Data Warehouse"
-             style="width:100%; height:200px; object-fit:cover; border-radius: 8px;"/>
-      </a>
-      <br/>
-      <b>Bioinformatics Data Warehouse</b><br/>
-      <sub>Designed a relational database schema in MySQL to store and query large-scale genomic metadata.</sub><br/>
-      🔗 <a href="https://github.com/darshan-bokar/Projects">Repo</a>
-      <br/>
-      <sub>Tags: Python, MySQL, Data Engineering</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/darshan-bokar/Projects/blob/main/Analysis/Transcriptomics-Workflow.md">
-        <img src="http://learn.nextwork.org/happy_maroon_jolly_red_currant/uploads/ai-llm-deepseek_gggggggg"
-             alt="Transcriptomics Analysis Workflow"
-             style="width:100%; height:200px; object-fit:cover; border-radius: 8px;"/>
-      </a>
-      <br/>
-      <b>Transcriptomics Analysis Workflow</b><br/>
-      <sub>Reproducible R and Bash scripts for RNA-Seq differential expression analysis managed via Conda.</sub><br/>
-      🔗 <a href="https://github.com/darshan-bokar/Projects">Repo</a>
-      <br/>
-      <sub>Tags: R, Linux, Conda, Genomics</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 📊 Stats
 <!-- Stats card by anuraghazra/github-readme-stats -->
 ![Darshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=darshan-borkar&show_icons=true&theme=gruvbox)
